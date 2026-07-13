@@ -26,6 +26,9 @@ offline RAG tooling for plant operations.
 Python · River · TimescaleDB · Modbus/PLC integration · Flask · Next.js · Ollama ·
 sentence-transformers · cross-encoder reranking
 
+## GitHub Stats
+![Piyush's GitHub stats](https://github-readme-stats.vercel.app/api?username=desaipiyush67-design&show_icons=true&theme=dark)
+
 ## Repos
 - [multimodel-rag](https://github.com/desaipiyush67-design/multimodel-rag) — offline multimodal RAG engine
 - [paryai/plant-document-rag-chatbot](https://github.com/paryai/plant-document-rag-chatbot) — RAG chatbot for plant documents
